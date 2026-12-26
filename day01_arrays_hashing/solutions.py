@@ -93,6 +93,8 @@ def contains_duplicate(nums):
 #
 # TIME O(n)   SPACE O(1)  (at most 26 letters)
 # ----------------------------------------------------------------
+
+#write with valid one
 def is_anagram(s, t):
     if len(s) != len(t):
         return False
